@@ -1,0 +1,81 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle shadow card -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-8">
+        <!-- Card body -->
+        <path android:pathData="M24,37 C24,33.686 26.686,31 30,31 L78,31 C81.314,31 84,33.686 84,37 L84,71 C84,74.314 81.314,77 78,77 L30,77 C26.686,77 24,74.314 24,71 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:endX="84"
+                    android:endY="77"
+                    android:startX="24"
+                    android:startY="31"
+                    android:type="linear">
+                    <item
+                        android:color="#1E4B9E"
+                        android:offset="0.0" />
+                    <item
+                        android:color="#0C2A5E"
+                        android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Card subtle border -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M24.8,37 C24.8,34.128 27.128,31.8 30,31.8 L78,31.8 C80.872,31.8 83.2,34.128 83.2,37 L83.2,71 C83.2,73.872 80.872,76.2 78,76.2 L30,76.2 C27.128,76.2 24.8,73.872 24.8,71 Z"
+            android:strokeWidth="1.2"
+            android:strokeColor="#667DD3FC" />
+
+        <!-- Luminous cyan stripe -->
+        <path
+            android:fillColor="#38BDF8"
+            android:pathData="M24,41 L84,41 L84,45.5 L24,45.5 Z" />
+
+        <!-- Contactless NFC arcs (top right of card) -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M67,35 A3,3 0 0,1 67,39"
+            android:strokeWidth="1.5"
+            android:strokeColor="#BAE6FD"
+            android:strokeLineCap="round" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M70,33.5 A5.5,5.5 0 0,1 70,40.5"
+            android:strokeWidth="1.5"
+            android:strokeColor="#7DD3FC"
+            android:strokeLineCap="round" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M73,32 A8,8 0 0,1 73,42"
+            android:strokeWidth="1.5"
+            android:strokeColor="#38BDF8"
+            android:strokeLineCap="round" />
+
+        <!-- Bold geometric "3" -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M34,53 L46,53 L39.5,60 L43,60 C46,60 47.5,62 47.5,64.5 C47.5,67.5 45,69.5 41,69.5 C37.5,69.5 35.5,68 34.5,66.5"
+            android:strokeWidth="3.6"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+        <!-- Bold geometric "8" -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M59,52.5 C62,52.5 64,54.2 64,56.5 C64,58.8 62,60.3 59,60.3 C56,60.3 54,58.8 54,56.5 C54,54.2 56,52.5 59,52.5 Z M59,60.3 C62.5,60.3 64.8,62.2 64.8,65 C64.8,67.8 62.5,69.5 59,69.5 C55.5,69.5 53.2,67.8 53.2,65 C53.2,62.2 55.5,60.3 59,60.3 Z"
+            android:strokeWidth="3.4"
+            android:strokeColor="#38BDF8"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>
